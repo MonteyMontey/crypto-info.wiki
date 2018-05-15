@@ -8,5 +8,5 @@ In order to fetch the necessary data a HTTP GET Request is being send to https:/
 We're navigating to https://api.coinmarketcap.com/v2/ticker/ and are closing the connection after the website responded, while using the HTTP 1.1.
 
 As a matter of fact coinmarketcap does only allow HTTPS and doesn't support pure HTTP for security reasons, which is why the request needs to be encrypted with SSL/TLS. I therefore made use of the [native-tls](https://github.com/sfackler/rust-native-tls) library which provides methods for SSL encryption.  
-
-
+***
+## Tree Data Structure
